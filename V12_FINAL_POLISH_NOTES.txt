@@ -1,0 +1,3 @@
+V12 final polish
+
+Updated figure typography, regenerated Figure 2 with a single legend and no label overlap, enlarged table typography for Springer/LNAI readability, and retained zero-flag anonymity report.

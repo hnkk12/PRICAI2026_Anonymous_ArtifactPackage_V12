@@ -1,0 +1,3 @@
+V12 revision notes
+
+This package supports the V12 PRICAI submission. Compared with the previous version, V12 fixes figure/table typography consistency and regenerates Figure 2 for clean standalone and manuscript rendering.

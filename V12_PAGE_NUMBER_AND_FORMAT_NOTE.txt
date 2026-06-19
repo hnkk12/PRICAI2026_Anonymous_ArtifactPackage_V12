@@ -1,0 +1,1 @@
+V12 artifact is data-identical to the V11 cleaned artifact. The manuscript-only update fixes PDF page-number placement, running-head removal, and first-page pagination. Artifact QC remains zero flagged sensitive strings.
